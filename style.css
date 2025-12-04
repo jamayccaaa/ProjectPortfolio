@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Aboreto&display=swap');
+
+body {
+  margin: 0;
+  font-family: "Aboreto", system-ui;
+  background-color: #EFF1ED;
+  position: relative;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 3em;
+  color: #373D20;
+}
+
+#hint {
+  text-align: center;
+  margin-top: 9 rem;
+  color: #373D20;
+  font-size: 0.9rem;
+}
+
+#container3D canvas {
+  width: 100vw !important;
+  height: 100vh !important;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+
+#flash {
+  position: fixed;
+  inset: 0;
+  background: #ffffff;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+  z-index: 20;
+}
+
+#flash.flash-on {
+  opacity: 1;
+}
+

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+
+<!-- CSS STYLE-->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    #desktop-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-image: url("models/background.jpeg");
+      background-size: cover;
+      background-position: center;
+      z-index: 1;
+    }
+
+     #desktop-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100vw;
+      height: 800px;
+      background-image: url("models/bar.png");
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: bottom;
+      z-index: 2;
+      pointer-events: none;
+    }
+    
+    #back-button {
+    position: fixed;
+    bottom: -4px;     
+    left: -10px;       
+    z-index: 3;      
+    }
+
+    #back-button img {
+    width: 90px;      
+    height: auto;
+    cursor: pointer;
+    }
+    
+    #note-button {
+    position: fixed;
+    bottom: -4px;     
+    left: 41px;       
+    z-index: 3;      
+    }
+
+    #note-button img {
+    width: 90px;      
+    height: auto;
+    cursor: pointer;
+    }
+
+    #trash-button {
+    position: fixed;
+    bottom: -4px;     
+    left: 80px;       
+    z-index: 3;      
+    }
+
+    #trash-button img {
+    width: 100px;      
+    height: auto;
+    cursor: pointer;
+    }
+
+    #search-button {
+    position: fixed;
+    bottom: -4px;     
+    left: 138px;       
+    z-index: 3;      
+    }
+
+    #search-button img {
+    width: 90px;      
+    height: auto;
+    cursor: pointer;
+    }
+
+    #pinned-button {
+    position: fixed;
+    bottom: -4px;     
+    right: -10px;       
+    z-index: 3;      
+    }
+
+    #pinned-popup-box { 
+      position: relative; 
+    }
+
+    #pinned-button img {
+    width: 90px;      
+    height: auto;
+    cursor: pointer;
+    }
+
+    #pinned-popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: none;     
+    justify-content: center;
+    align-items: center;
+    z-index: 999999999;
+    }
+
+    #pinned-popup-box img {
+    width: 700px;       
+    height: auto;
+    display: block;
+    border-radius: 4px;
+    }
+
+    #about-popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000000;
+    }
+
+   #about-close-btn {
+    position: absolute;
+    top: 41px;
+    right: 116px;
+    width: 25px;
+    height: 13.5px;
+    background: rgba(255, 0, 0, 0.6);
+    border: 1px solid rgb(81, 108, 137);
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+  }
+
+  .date-time {
+    position: fixed;
+    bottom: 8.5px;      
+    right: 70px;      
+    text-align: right;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    z-index: 5; 
+  }
+
+  .time {
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 2px;
+  }
+
+  .date {
+    font-size: 0.8rem;
+  }
+
+  .message {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 3;
+  pointer-events: none;
+}
+
+#message-proj2 {
+  position: relative;
+  max-width: 65vw;
+  max-height: 65vh;
+}
+
+#message-proj2 img {
+  width: 100%;
+  height: auto;
+  display: block;
+  pointer-events: auto;
+}
+
+.hotspot {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  background: transparent;
+  pointer-events: auto; 
+}
+
+.github-btn {
+  left: 22%;      
+  bottom: 24%;  
+  width: 25%;    
+  height: 13%;    
+}
+
+.website-btn {
+  right: 23%;
+  bottom: 24%;
+  width: 25%;
+  height: 13%;
+}
+
+.close-btn {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  background: transparent;
+  right: 15%;     
+  top: 19%;      
+  width: 8%;     
+  height: 10%;    
+}
+
+  </style> 
+<!-- CSS STYLE-->
+
+</head>
+<body>
+    <div id="desktop-bg"></div>
+    
+    <div id="desktop-bar"></div>
+
+  <div id="back-button">
+    <a href="page2.html">
+    <img src="models/back.png" id="back" alt="Back"></a>
+  </div>
+
+  <div id="note-button">
+    <a href="about.html">
+    <img src="models/about.png" id="notes" alt="Notes"></a>
+  </div>
+
+  <div id="trash-button">
+    <a href="trash.html">
+    <img src="models/trash.png" id="trash" alt="Trash"></a>
+  </div>
+
+  <div id="search-button">
+    <a href="https://www.google.com/">
+    <img src="models/search.png" id="search" alt="Search"></a>
+  </div>
+
+ <div id="pinned-popup-overlay">
+  <div id="pinned-popup-box">
+    <img src="models/info.png" id="pinned-popup-img" alt="">
+    <button id="about-close-btn">X</button>
+    <a href="page2.html"></a>
+  </div>
+</div> 
+
+<div class="date-time">
+  <div class="time" id="time"></div>
+  <div class="date" id="date"></div>
+</div>
+
+<div class="message">
+  <div id="message-proj2">
+    <img src="models/Proj2.png" id="Proj2" alt="Reminder popup">
+
+     <a href="page2.html"
+       target="_blank"
+       class="hotspot close-btn"></a>
+
+    <a href="https://github.com/jamayccaaa/comics_.git"
+       target="_blank"
+       class="hotspot github-btn"></a>
+
+    <a href="https://jamayccaaa.github.io/comics_/"
+       target="_blank"
+       class="hotspot website-btn"></a>
+  </div>
+</div>
+
+
+
+<!-- JAVASCRIPT -->
+<script>
+const pinnedBtn = document.getElementById("pinned");
+const pinnedOverlay = document.getElementById("pinned-popup-overlay");
+const aboutCloseBtn = document.getElementById("about-close-btn");
+
+pinnedBtn.addEventListener("click", () => {
+  pinnedOverlay.style.display = "flex";
+});
+
+pinnedOverlay.addEventListener("click", (event) => {
+  if (event.target === pinnedOverlay) {
+    pinnedOverlay.style.display = "none";
+  }
+});
+
+aboutCloseBtn.addEventListener("click", (event) => {
+  event.stopPropagation();
+  pinnedOverlay.style.display = "none";
+});
+
+function updateDateTime() {
+const now = new Date();
+const dateOptions = { year: 'numeric', month: 'long', day: 'numeric' };
+const formattedDate = now.toLocaleDateString(undefined, dateOptions);
+document.getElementById('date').textContent = formattedDate;
+const timeOptions = { hour: '2-digit', minute: '2-digit', second: '2-digit' };
+const formattedTime = now.toLocaleTimeString(undefined, timeOptions);
+document.getElementById('time').textContent = formattedTime;
+}
+updateDateTime();
+setInterval(updateDateTime, 1000);
+
+</script>
+
+</body>
+</html>
